@@ -32,6 +32,15 @@ export default function Login({ onLogin }) {
         >
           Login
         </Button>
+         <Button
+          fullWidth
+          variant="contained"
+          sx={{ mt: 2 }}
+          onClick={() => user.email && user.password && onLogin()}
+        >
+          sign up
+        </Button>
+
       </Paper>
     </Container>
   );
